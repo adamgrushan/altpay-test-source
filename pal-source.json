@@ -46,11 +46,7 @@
                         "en": "This beta actually fixes duplicate inputs when pressing the D-Pad.\n\nPREVIOUS BETA\n\nCamera Gestures\n• Pinch to zoom\n• Swipe to adjust exposure\n• Double-tap to switch cameras\n\nRedesigned Camera UI\n• Prominent shutter button to easily capture photos\n• Dedicated filter button to change GB Camera filters\n\nApp Icon\n• Red theme to match updated camera UI\n\nFIXED\n• Fixed occasional duplicate button inputs",
                         "pt-BR": "Esta versão beta corrige comandos duplicados ao pressionar o D-Pad.\n\nBETA ANTERIOR\n\nGestos da câmera\n• Use o gesto de pinça para ampliar\n• Deslize para ajustar a exposição\n• Toque duas vezes para alternar entre as câmeras\n\nInterface do usuário da câmera refeita\n• Botão do obturador em destaque para capturar fotos com facilidade\n• Botão de filtro dedicado para alterar os filtros da Game Boy Camera\n\nÍcone do aplicativo\n• Tema vermelho para combinar com a interface de usuário da câmera atualizada\n\nCORREÇÕES\n• Corrigimos o problema ocasional de comando duplicado dos botões"
                     },
-                    "downloadURL": "https://www.patreon.com/posts/135242546",
-                    "assetURLs": {
-                        "manifest": "https://www.patreon.com/file?h=135242546&m=519875793",
-                        "signature": "https://www.patreon.com/file?h=135242546&m=519875792"
-                    },
+                    "downloadURL": "https://raw.githubusercontent.com/adamgrushan/altpay-test-source/main/delta-camera",
                     "size": 2882282,
                     "minOSVersion": "18.2"
                 }
