@@ -1,0 +1,73 @@
+{
+    "name": "AltPay Test Source (PAL)",
+    "subtitle": "Delta Camera (Beta) with AltPay, for testing.",
+    "description": "Test source for the AltPay prototype in AltStore PAL. Lists Delta Camera (Beta) as a $3 one-time purchase paid through the Paddle sandbox, instead of a Patreon pledge.",
+    "website": "https://github.com/AdamGrushan/altstore-altpay",
+    "tintColor": "#C81C20",
+    "featuredApps": [
+        "com.rileytestut.DeltaCamera.Beta"
+    ],
+    "apps": [
+        {
+            "name": "Delta Camera",
+            "bundleIdentifier": "com.rileytestut.DeltaCamera.Beta",
+            "marketplaceID": "6747407931",
+            "developerName": "Riley & Shane",
+            "subtitle": "Take Game Boy Camera photos in modern fashion",
+            "localizedSubtitles": {
+                "ja": "ゲームボーイカメラで現代風に写真を撮れます",
+                "en": "Take Game Boy Camera photos in modern fashion",
+                "pt-BR": "Tire fotos com a Game Boy Camera de um jeito moderno"
+            },
+            "localizedDescription": "Introducing Delta Camera: THE best way to take authentic Game Boy Camera photos! Relive the glory days of capturing 128x112 black-and-white images in a quirky way — now with all the conveniences of a modern camera app.\n\nFeatures:\n\n- Full Game Boy Camera Support\n- Camera Control Integration\n- Manual Exposure + Zoom\n- Export photos to Photos app\n\nNOTE: You must provide your own Game Boy Camera ROM in order to use this app.\n\nDelta and AltStore LLC are in no way affiliated with Nintendo. The names \"Nintendo\" and “Game Boy Camera” are registered trademarks of Nintendo Co., Ltd.",
+            "localizedDescriptions": {
+                "ja": "Delta Cameraのご紹介：本物のゲームボーイカメラ風の写真を撮影する最高の方法！ユニークな方法で128x112の白黒画像を撮影する栄光の時代を再現 — 現代のカメラアプリの利便性をすべて備えています。\n\n特徴\n\n・ゲームボーイカメラ完全対応\n・カメラコントロール統合\n・手動露出＋ズーム\n・写真を写真アプリへエクスポート\n\n注：本アプリ利用には、ご自身でゲームボーイカメラROMをご用意いただく必要があります。\n\nDeltaおよびAltStore LLCは任天堂と一切関係ありません。「Nintendo」および「Game Boy Camera」は任天堂株式会社の登録商標です。",
+                "en": "Introducing Delta Camera: THE best way to take authentic Game Boy Camera photos! Relive the glory days of capturing 128x112 black-and-white images in a quirky way — now with all the conveniences of a modern camera app.\n\nFeatures:\n\n- Full Game Boy Camera Support\n- Camera Control Integration\n- Manual Exposure + Zoom\n- Export photos to Photos app\n\nNOTE: You must provide your own Game Boy Camera ROM in order to use this app.\n\nDelta and AltStore LLC are in no way affiliated with Nintendo. The names \"Nintendo\" and “Game Boy Camera” are registered trademarks of Nintendo Co., Ltd.",
+                "pt-BR": "Apresentamos a Delta Camera: o melhor jeito de tirar fotos autênticas da Game Boy Camera! Reviva os bons tempos de tirar fotos em preto e branco de 128x112 de um jeito divertido, agora com todas as vantagens de um aplicativo de câmera moderno.\n\nRecursos:\n\n- Suporte completo à Game Boy Camera\n- Integração de controle de câmera\n- Exposição manual + Zoom\n- Exportar fotos para o aplicativo Fotos\n\nNOTA: você precisa fornecer sua própria ROM da Game Boy Camera para usar este aplicativo.\n\nDelta e AltStore LLC não possuem qualquer vínculo com a Nintendo. Os nomes \"Nintendo\" e \"Game Boy Camera\" são marcas registradas da Nintendo Co., Ltd."
+            },
+            "iconURL": "https://cdn.altstore.io/file/altstore/images/delta-camera/DCAppIcon.png",
+            "tintColor": "C81C20",
+            "category": "photo-video",
+            "beta": true,
+            "screenshots": [
+                "https://cdn.altstore.io/file/altstore/images/delta-camera/screenshots/dc_screenshot0.PNG",
+                "https://cdn.altstore.io/file/altstore/images/delta-camera/screenshots/dc_screenshot1.PNG",
+                "https://cdn.altstore.io/file/altstore/images/delta-camera/screenshots/dc_screenshot2.PNG"
+            ],
+            "versions": [
+                {
+                    "version": "1.0.4",
+                    "buildVersion": "13",
+                    "marketingVersion": "1.0b2a (13)",
+                    "date": "2025-08-21T14:00:00-05:00",
+                    "localizedDescription": "This beta actually fixes duplicate inputs when pressing the D-Pad.\n\nPREVIOUS BETA\n\nCamera Gestures\n• Pinch to zoom\n• Swipe to adjust exposure\n• Double-tap to switch cameras\n\nRedesigned Camera UI\n• Prominent shutter button to easily capture photos\n• Dedicated filter button to change GB Camera filters\n\nApp Icon\n• Red theme to match updated camera UI\n\nFIXED\n• Fixed occasional duplicate button inputs",
+                    "localizedDescriptions": {
+                        "ja": "このベータ版では、Dパッド操作時の重複入力を修正しました。\n\n以前のベータ版\n\nカメラジェスチャー\n• ピンチ操作でズーム\n• スワイプ操作で露出調整\n• ダブルタップでカメラ切り替え\n\nカメラUIの再設計\n• 目立つシャッターボタンで簡単に写真撮影\n• GBカメラフィルター変更用の専用フィルターボタン\n\nアプリアイコン\n• 更新されたカメラUIに合わせた赤テーマ\n\n修正点\n• 偶発的なボタン入力の重複を修正",
+                        "en": "This beta actually fixes duplicate inputs when pressing the D-Pad.\n\nPREVIOUS BETA\n\nCamera Gestures\n• Pinch to zoom\n• Swipe to adjust exposure\n• Double-tap to switch cameras\n\nRedesigned Camera UI\n• Prominent shutter button to easily capture photos\n• Dedicated filter button to change GB Camera filters\n\nApp Icon\n• Red theme to match updated camera UI\n\nFIXED\n• Fixed occasional duplicate button inputs",
+                        "pt-BR": "Esta versão beta corrige comandos duplicados ao pressionar o D-Pad.\n\nBETA ANTERIOR\n\nGestos da câmera\n• Use o gesto de pinça para ampliar\n• Deslize para ajustar a exposição\n• Toque duas vezes para alternar entre as câmeras\n\nInterface do usuário da câmera refeita\n• Botão do obturador em destaque para capturar fotos com facilidade\n• Botão de filtro dedicado para alterar os filtros da Game Boy Camera\n\nÍcone do aplicativo\n• Tema vermelho para combinar com a interface de usuário da câmera atualizada\n\nCORREÇÕES\n• Corrigimos o problema ocasional de comando duplicado dos botões"
+                    },
+                    "downloadURL": "https://www.patreon.com/posts/135242546",
+                    "assetURLs": {
+                        "manifest": "https://www.patreon.com/file?h=135242546&m=519875793",
+                        "signature": "https://www.patreon.com/file?h=135242546&m=519875792"
+                    },
+                    "size": 2882282,
+                    "minOSVersion": "18.2"
+                }
+            ],
+            "appPermissions": {
+                "privacy": {
+                    "NSCameraUsageDescription": "Delta Camera uses your camera to emulate the Game Boy Camera.",
+                    "NSPhotoLibraryAddUsageDescription": "Delta Camera needs access to your photo library to save photos."
+                }
+            },
+            "altpay": {
+                "price": "3.00",
+                "currency": "USD",
+                "checkoutURL": "https://sandbox-pay.paddle.io/hsc_01m87bqcze8mjejfdmyerqd460_fk6x9e4yvb83m6y2mr1311h2kxjf01ww",
+                "priceID": "pri_01m8w9w54mpn7xsamf6kcbqxmk"
+            }
+        }
+    ],
+    "news": []
+}
